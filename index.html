@@ -1,1 +1,117 @@
 
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b46">
+<title>Bule Hora University | Website Design Preview</title>
+<style>
+:root{--navy:#102b46;--blue:#1c5275;--gold:#c7a45b;--ink:#1c2b39;--muted:#607080;--paper:#f5f7f8;--line:#dce3e8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Georgia,"Times New Roman",serif}
+a{color:inherit}
+.top{background:var(--navy);color:#fff;font:13px/1.4 Arial,sans-serif;padding:9px max(22px,calc((100% - 1200px)/2));display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.top a{color:#fff;text-decoration:none}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.head{max-width:1200px;margin:auto;padding:20px 22px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.seal{width:58px;height:58px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--navy);font:700 17px Arial,sans-serif;letter-spacing:1px;flex:none}
+.brand strong{display:block;color:var(--navy);font:700 21px/1.2 Georgia,serif}
+.brand small{display:block;color:var(--muted);font:12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-top:5px}
+nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap;font:600 13px Arial,sans-serif}
+nav a{text-decoration:none;color:var(--navy);padding:9px 0;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--gold)}
+.hero{background:linear-gradient(120deg,#102b46,#1d5274);color:white}
+.hero-in{max-width:1200px;margin:auto;padding:72px 22px 68px}
+.kicker{font:700 12px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#e7c77e}
+h1{font-size:clamp(34px,5vw,58px);line-height:1.08;max-width:780px;margin:16px 0}
+.hero p{font-size:19px;max-width:700px;color:#e7edf2;margin:0 0 24px}
+.btn{display:inline-block;background:var(--gold);color:#142c40;padding:12px 18px;text-decoration:none;font:700 13px Arial,sans-serif;border-radius:2px}
+.wrap{max-width:1200px;margin:auto;padding:46px 22px}
+.intro{display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:start}
+h2{font-size:30px;color:var(--navy);line-height:1.2;margin:0 0 12px}
+.lead{font-size:18px;color:#435463}
+.note{border-left:4px solid var(--gold);padding:18px 20px;background:#fff;font:14px/1.6 Arial,sans-serif;color:#405160}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.tile{background:#fff;border:1px solid var(--line);padding:22px;min-height:150px}
+.tile h3{margin:0 0 8px;color:var(--navy);font-size:19px}
+.tile p{margin:0;color:var(--muted);font:14px/1.55 Arial,sans-serif}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.links a{border:1px solid var(--line);background:#fff;padding:10px 13px;text-decoration:none;color:var(--navy);font:13px Arial,sans-serif}
+.original{background:#fff;border-top:1px solid var(--line);padding:35px 0}
+.original-head{max-width:1200px;margin:auto;padding:0 22px 18px}
+.original-head p{font:14px/1.5 Arial,sans-serif;color:var(--muted);margin:6px 0}
+.frame-wrap{max-width:1400px;margin:auto;padding:0 14px}
+iframe{display:block;width:100%;height:1000px;border:1px solid var(--line);background:#fff}
+footer{background:var(--navy);color:#e7edf2;padding:30px 22px;font:13px Arial,sans-serif}
+.foot{max-width:1200px;margin:auto;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+@media(max-width:850px){.head{align-items:flex-start;flex-direction:column}nav{gap:12px}.intro{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.hero-in{padding:52px 22px}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.brand strong{font-size:18px}.hero p{font-size:17px}iframe{height:850px}}
+</style>
+</head>
+<body>
+<div class="top">
+  <span>Public University · Oromia, Ethiopia</span>
+  <span><a href="https://bhu.edu.et/">Official website</a>　|　<a href="https://bhu.edu.et/offices/service/ict/">ICT Directorate</a></span>
+</div>
+<header>
+  <div class="head">
+    <a class="brand" href="#home" aria-label="Bule Hora University">
+      <span class="seal">BHU</span>
+      <span><strong>Bule Hora University</strong><small>Knowledge · Research · Community Service</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="https://bhu.edu.et/">Home</a>
+      <a href="https://bhu.edu.et/about-us/">About</a>
+      <a href="https://bhu.edu.et/research/">Research</a>
+      <a href="https://bhu.edu.et/academics/">Academics</a>
+      <a href="https://bhu.edu.et/internationalization/">International</a>
+      <a href="https://bhu.edu.et/news/">News</a>
+    </nav>
+  </div>
+</header>
+<main id="home">
+<section class="hero">
+ <div class="hero-in">
+  <div class="kicker">Bule Hora University · Ethiopia</div>
+  <h1>Where Indigenous Knowledge Meets Innovation</h1>
+  <p>Welcome to Bule Hora University. Explore our teaching, research, community service, academic programs and partnerships through the University’s official website.</p>
+  <a class="btn" href="https://bhu.edu.et/">Explore the official University website</a>
+ </div>
+</section>
+<section class="wrap">
+ <div class="intro">
+  <div>
+   <h2>A university rooted in knowledge and community</h2>
+   <p class="lead">This is a non-destructive design preview. The University’s existing pages remain the source of truth while a complete, authorized content-and-image migration is prepared.</p>
+  </div>
+  <aside class="note"><strong>Content-preservation rule</strong><br>Do not delete, rewrite, rename, or replace any existing University text, photograph, logo, announcement, academic listing, Gadaa record, partnership mark, or link. Verify every page against an official backup before launch.</aside>
+ </div>
+ <div class="grid">
+  <article class="tile"><h3>Research</h3><p>Research, publication, ethics, dissemination and indigenous knowledge.</p></article>
+  <article class="tile"><h3>Academics</h3><p>Colleges, institutes, schools, academic programs and registrar services.</p></article>
+  <article class="tile"><h3>Internationalization</h3><p>Partnerships, projects and international affiliated staff.</p></article>
+  <article class="tile"><h3>University Offices</h3><p>Administration, services, ICT, e-learning and community services.</p></article>
+ </div>
+ <div class="links" aria-label="Official website sections">
+  <a href="https://bhu.edu.et/">Official Home</a>
+  <a href="https://bhu.edu.et/offices/service/ict/">ICT Directorate</a>
+  <a href="https://bhu.edu.et/">News & Announcements</a>
+  <a href="https://bhu.edu.et/">Photo Gallery & Downloads</a>
+ </div>
+</section>
+<section class="original" id="official-content">
+ <div class="original-head">
+  <h2>Existing official website — preserved</h2>
+  <p>The original website is shown below without editing it. This keeps its current words, photographs, galleries and institutional records accessible while the complete redesign is prepared from an authorized site backup.</p>
+ </div>
+ <div class="frame-wrap">
+  <iframe src="https://bhu.edu.et/" title="Original Bule Hora University website" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+ </div>
+</section>
+</main>
+<footer><div class="foot"><span>Bule Hora University · Website design preview</span><span><a href="https://bhu.edu.et/" style="color:#fff">bhu.edu.et</a></span></div></footer>
+</body>
+</html>
